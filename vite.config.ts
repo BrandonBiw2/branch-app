@@ -18,6 +18,7 @@ export default defineConfig(({ mode }) => {
       __API_BASE__: JSON.stringify(env.VITE_API_URL ?? ''),
     },
     server: {
+      host: true,
       port: 5173,
       proxy: {
         '/api': {
